@@ -1,6 +1,6 @@
 # Abbreviations for transcriptionists
 
-229 abbreviations for people who type from a recording: medical reports, depositions and interviews. You type `pt` and a space, and it says "patient". Free for anyone to use, change and pass on ([CC0](LICENSE)).
+283 abbreviations for people who type from a recording: medical reports, hearings, depositions and interviews. You type `pt` and a space, and it says "patient". Free for anyone to use, change and pass on ([CC0](LICENSE)).
 
 Each one waits for the end of the word, so `pt` never goes off inside "ptosis".
 
@@ -13,6 +13,8 @@ Each one waits for the end of the word, so `pt` never goes off inside "ptosis".
 | espanso | [the match file](transcription-abbreviations.yml) | Put it in espanso's `match` folder |
 | Slashtype | [the table](transcription-abbreviations.csv) | Import it in the app |
 | Another program that reads a list | [the table](transcription-abbreviations.csv), or [the same with tabs](transcription-abbreviations.txt) | Abbreviation first, text second |
+
+**Only court work?** The 141 for hearings and depositions (speakers, objections, parentheticals) are in files of their own: [Word](court-transcription-abbreviations.bas), [AutoHotkey](court-transcription-abbreviations.ahk), [espanso](court-transcription-abbreviations.yml), [CSV](court-transcription-abbreviations.csv), [text with tabs](court-transcription-abbreviations.txt). Use these or the whole list, not both.
 
 **Word.** AutoCorrect has no import button, so a small macro types the list in for you:
 
@@ -27,12 +29,14 @@ An abbreviation you already have stays as it is. `RemoveTranscriptionAbbreviatio
 
 - **Read it first and throw out what you don't want.** The same letters mean different things to different doctors. Left out on purpose: `dc` (discharge or discontinue), `ms` (a disease, a drug or a state), `bid` and `sob` (both are words).
 - Capitals: `Pt` gives "Patient". In AutoHotkey and espanso `PT` gives "PATIENT", so write "physical therapy" out there.
+- `[name]`, `[number]` and `[time]` are places to fill in, as in `BY MR. [name]:`. Slashtype selects the first one, and Tab goes to the next. In the other programs you type over it yourself.
+- Courts and agencies differ in their parentheticals. Change a text to what yours asks.
 - Keep names and anything else about a patient or a client out of any such list.
 - It saves keys. It does not replace proofreading, or the style guide of the firm you type for.
 
 ## What we checked
 
-Each change to the script runs on Windows with AutoHotkey 2, which types a line with it ([the check](.github/workflows/check.yml)). The table, the script and the espanso file are read back and compared with each other. We have no copy of Word to run the macro in: it uses two calls from [Microsoft's reference](https://learn.microsoft.com/office/vba/api/word.autocorrectentries.add), and if it stops on your version, please open an issue with the message.
+Each change to the two scripts runs on Windows with AutoHotkey 2, which types a line with each ([the check](.github/workflows/check.yml)). The table, the script and the espanso file are read back and compared with each other. We have no copy of Word to run the macro in: it uses two calls from [Microsoft's reference](https://learn.microsoft.com/office/vba/api/word.autocorrectentries.add), and if it stops on your version, please open an issue with the message.
 
 Something missing, or wrong for your field? Open an issue with the abbreviation and its text.
 
@@ -232,6 +236,13 @@ Something missing, or wrong for your field? Open an issue with the abbreviation 
 | `objs` | Objection. Calls for speculation. |
 | `obja` | Objection. Asked and answered. |
 | `objv` | Objection. Vague and ambiguous. |
+| `objc` | Objection. Compound. |
+| `objn` | Objection. Nonresponsive. |
+| `objm` | Objection. Mischaracterizes the testimony. |
+| `objg` | Objection. Argumentative. |
+| `objo` | Objection. Calls for a legal conclusion. |
+| `objx` | Objection. Beyond the scope. |
+| `objd` | Objection. Assumes facts not in evidence. |
 | `lfnd` | Lacks foundation. |
 | `mts` | Move to strike. |
 | `dyr` | do you recall |
@@ -252,6 +263,63 @@ Something missing, or wrong for your field? Open an issue with the abbreviation 
 | `msj` | motion for summary judgment |
 | `mtd` | motion to dismiss |
 | `tro` | temporary restraining order |
+| `nfq` | No further questions. |
+| `nfh` | Nothing further, Your Honor. |
+| `pwt` | Pass the witness. |
+| `sust` | Sustained. |
+| `ovrl` | Overruled. |
+| `mapp` | May I approach the witness? |
+| `lrr` | Let the record reflect that |
+| `rtq` | Could you repeat the question? |
+| `lgj` | ladies and gentlemen of the jury |
+| `brdt` | beyond a reasonable doubt |
+| `poev` | preponderance of the evidence |
+| `ccev` | clear and convincing evidence |
+| `mlim` | motion in limine |
+| `pbc` | probable cause |
+| `stpn` | stipulation |
+| `affd` | affidavit |
+| `intg` | interrogatories |
+| `sbp` | subpoena |
+
+### Parentheticals
+
+| Type | Get |
+| --- | --- |
+| `wrec` | (Whereupon, a brief recess was taken.) |
+| `wrft` | (Whereupon, a recess was taken from \[start] to \[end].) |
+| `wlun` | (Whereupon, a lunch recess was taken.) |
+| `wswn` | (Whereupon, the witness was sworn.) |
+| `wexh` | (Whereupon, Exhibit \[number] was marked for identification.) |
+| `wrcv` | (Whereupon, Exhibit \[number] was received in evidence.) |
+| `wotr` | (Whereupon, a discussion was held off the record.) |
+| `wsdb` | (Whereupon, a sidebar conference was held.) |
+| `wrqb` | (Whereupon, the record was read back.) |
+| `wdoc` | (Witness reviews document.) |
+| `wjin` | (Whereupon, the jury entered the courtroom.) |
+| `wjout` | (Whereupon, the jury left the courtroom.) |
+| `wcnl` | (Whereupon, the proceedings concluded at \[time].) |
+
+### Examination and court speakers
+
+| Type | Get |
+| --- | --- |
+| `dirx` | DIRECT EXAMINATION |
+| `crsx` | CROSS-EXAMINATION |
+| `rdrx` | REDIRECT EXAMINATION |
+| `rcrx` | RECROSS-EXAMINATION |
+| `exmn` | EXAMINATION |
+| `bymr` | BY MR. \[name]: |
+| `byms` | BY MS. \[name]: |
+| `mrn` | MR. \[name]: |
+| `msn` | MS. \[name]: |
+| `tclk` | THE CLERK: |
+| `tblf` | THE BAILIFF: |
+| `trpt` | THE REPORTER: |
+| `tvid` | THE VIDEOGRAPHER: |
+| `tintp` | THE INTERPRETER: |
+| `tdef` | THE DEFENDANT: |
+| `tjur` | THE JUROR: |
 
 ### Marks and speakers
 
@@ -309,4 +377,4 @@ Something missing, or wrong for your field? Open an issue with the abbreviation 
 
 ## Who made this
 
-The people behind [Slashtype](https://slashtype.co/text-expander-for-medical-transcription?utm_source=github&utm_medium=list&utm_campaign=transcription-abbreviations), a text expander for Windows and Mac. It types these in every program, the browser and a remote desktop included, and keeps them the same on all your computers. It is free for 20 abbreviations and $39 once for as many as you like. You don't need it for this list.
+The people behind Slashtype, a text expander for Windows and Mac, with a page for [medical transcription](https://slashtype.co/text-expander-for-medical-transcription?utm_source=github&utm_medium=list&utm_campaign=transcription-abbreviations) and one for [court transcription](https://slashtype.co/text-expander-for-court-transcription?utm_source=github&utm_medium=list&utm_campaign=transcription-abbreviations). It types these in every program, the browser and a remote desktop included, and keeps them the same on all your computers. It is free for 20 abbreviations and $39 once for as many as you like. You don't need it for this list.

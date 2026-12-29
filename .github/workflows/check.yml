@@ -9,10 +9,16 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: choco install autohotkey -y --no-progress
-      - name: Type a line with the script
+      - name: Type a line with each script
         shell: pwsh
         run: |
-          @'
+          $ahk = (Get-ChildItem "$env:ProgramFiles\AutoHotkey" -Recurse -Filter AutoHotkey64.exe | Select-Object -First 1).FullName
+          $wrong = 0
+          foreach ($line in @(
+            @("transcription-abbreviations.ahk", "Pt has ptosis and a hx of htn, dm2. idr, ina then", "Patient has ptosis and a history of hypertension, type 2 diabetes mellitus. I don't recall, [inaudible] then"),
+            @("court-transcription-abbreviations.ahk", "twn idr, yh. wrec bymr then", "THE WITNESS: I don't recall, Your Honor. (Whereupon, a brief recess was taken.) BY MR. [name]: then")
+          )) {
+            @'
           #Requires AutoHotkey v2.0
           box := Gui()
           field := box.AddEdit("w600")
@@ -21,7 +27,7 @@ jobs:
           field.Focus()
           SendLevel 1
           SetKeyDelay 30, 10
-          for word in StrSplit("Pt has ptosis and a hx of htn, dm2. idr, ina then", " ") {
+          for word in StrSplit(A_Args[1], " ") {
               SendEvent "{Text}" (A_Index > 1 ? " " : "") word
               Sleep 400
           }
@@ -29,14 +35,16 @@ jobs:
           FileAppend field.Value, "typed.txt", "UTF-8"
           ExitApp
           '@ | Set-Content typing.ahk
-          $ahk = (Get-ChildItem "$env:ProgramFiles\AutoHotkey" -Recurse -Filter AutoHotkey64.exe | Select-Object -First 1).FullName
-          $list = Start-Process $ahk -ArgumentList '/ErrorStdOut', 'transcription-abbreviations.ahk' -NoNewWindow -RedirectStandardError list.txt -PassThru
-          Start-Sleep 3
-          Get-Content list.txt
-          if ($list.HasExited) { "The script stopped by itself"; exit 1 }
-          Start-Process $ahk -ArgumentList '/ErrorStdOut', 'typing.ahk' -NoNewWindow -RedirectStandardError errors.txt -Wait
-          Get-Content errors.txt
-          $typed = Get-Content typed.txt -Raw
-          "Typed: $typed"
-          $want = "Patient has ptosis and a history of hypertension, type 2 diabetes mellitus. I don't recall, [inaudible] then"
-          if ($typed.Trim() -cne $want) { "Wanted: $want"; exit 1 }
+            Remove-Item typed.txt -ErrorAction Ignore
+            $list = Start-Process $ahk -ArgumentList '/ErrorStdOut', $line[0] -NoNewWindow -RedirectStandardError list.txt -PassThru
+            Start-Sleep 3
+            Get-Content list.txt
+            if ($list.HasExited) { "The script stopped by itself"; exit 1 }
+            Start-Process $ahk -ArgumentList '/ErrorStdOut', 'typing.ahk', "`"$($line[1])`"" -NoNewWindow -RedirectStandardError errors.txt -Wait
+            Get-Content errors.txt
+            Stop-Process $list
+            $typed = Get-Content typed.txt -Raw
+            "$($line[0]) typed: $typed"
+            if ($typed.Trim() -cne $line[2]) { "Wanted: $($line[2])"; $wrong++ }
+          }
+          exit $wrong

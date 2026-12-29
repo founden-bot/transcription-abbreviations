@@ -1,7 +1,7 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 #Hotstring T
-; 229 abbreviations for transcription. https://slashtype.co/text-expander-for-medical-transcription
+; 283 abbreviations for transcription. https://slashtype.co/text-expander-for-medical-transcription
 
 ; Medical history and symptoms
 ::pt::patient
@@ -179,6 +179,13 @@
 ::objs::Objection. Calls for speculation.
 ::obja::Objection. Asked and answered.
 ::objv::Objection. Vague and ambiguous.
+::objc::Objection. Compound.
+::objn::Objection. Nonresponsive.
+::objm::Objection. Mischaracterizes the testimony.
+::objg::Objection. Argumentative.
+::objo::Objection. Calls for a legal conclusion.
+::objx::Objection. Beyond the scope.
+::objd::Objection. Assumes facts not in evidence.
 ::lfnd::Lacks foundation.
 ::mts::Move to strike.
 ::dyr::do you recall
@@ -199,6 +206,57 @@
 ::msj::motion for summary judgment
 ::mtd::motion to dismiss
 ::tro::temporary restraining order
+::nfq::No further questions.
+::nfh::Nothing further, Your Honor.
+::pwt::Pass the witness.
+::sust::Sustained.
+::ovrl::Overruled.
+::mapp::May I approach the witness?
+::lrr::Let the record reflect that
+::rtq::Could you repeat the question?
+::lgj::ladies and gentlemen of the jury
+::brdt::beyond a reasonable doubt
+::poev::preponderance of the evidence
+::ccev::clear and convincing evidence
+::mlim::motion in limine
+::pbc::probable cause
+::stpn::stipulation
+::affd::affidavit
+::intg::interrogatories
+::sbp::subpoena
+
+; Parentheticals
+::wrec::(Whereupon, a brief recess was taken.)
+::wrft::(Whereupon, a recess was taken from [start] to [end].)
+::wlun::(Whereupon, a lunch recess was taken.)
+::wswn::(Whereupon, the witness was sworn.)
+::wexh::(Whereupon, Exhibit [number] was marked for identification.)
+::wrcv::(Whereupon, Exhibit [number] was received in evidence.)
+::wotr::(Whereupon, a discussion was held off the record.)
+::wsdb::(Whereupon, a sidebar conference was held.)
+::wrqb::(Whereupon, the record was read back.)
+::wdoc::(Witness reviews document.)
+::wjin::(Whereupon, the jury entered the courtroom.)
+::wjout::(Whereupon, the jury left the courtroom.)
+::wcnl::(Whereupon, the proceedings concluded at [time].)
+
+; Examination and court speakers
+::dirx::DIRECT EXAMINATION
+::crsx::CROSS-EXAMINATION
+::rdrx::REDIRECT EXAMINATION
+::rcrx::RECROSS-EXAMINATION
+::exmn::EXAMINATION
+::bymr::BY MR. [name]:
+::byms::BY MS. [name]:
+::mrn::MR. [name]:
+::msn::MS. [name]:
+::tclk::THE CLERK:
+::tblf::THE BAILIFF:
+::trpt::THE REPORTER:
+::tvid::THE VIDEOGRAPHER:
+::tintp::THE INTERPRETER:
+::tdef::THE DEFENDANT:
+::tjur::THE JUROR:
 
 ; Marks and speakers
 ::ina::[inaudible]

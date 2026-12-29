@@ -164,6 +164,13 @@ objr,Objection. Relevance.,Depositions and court
 objs,Objection. Calls for speculation.,Depositions and court
 obja,Objection. Asked and answered.,Depositions and court
 objv,Objection. Vague and ambiguous.,Depositions and court
+objc,Objection. Compound.,Depositions and court
+objn,Objection. Nonresponsive.,Depositions and court
+objm,Objection. Mischaracterizes the testimony.,Depositions and court
+objg,Objection. Argumentative.,Depositions and court
+objo,Objection. Calls for a legal conclusion.,Depositions and court
+objx,Objection. Beyond the scope.,Depositions and court
+objd,Objection. Assumes facts not in evidence.,Depositions and court
 lfnd,Lacks foundation.,Depositions and court
 mts,Move to strike.,Depositions and court
 dyr,do you recall,Depositions and court
@@ -184,6 +191,53 @@ botr,back on the record,Depositions and court
 msj,motion for summary judgment,Depositions and court
 mtd,motion to dismiss,Depositions and court
 tro,temporary restraining order,Depositions and court
+nfq,No further questions.,Depositions and court
+nfh,"Nothing further, Your Honor.",Depositions and court
+pwt,Pass the witness.,Depositions and court
+sust,Sustained.,Depositions and court
+ovrl,Overruled.,Depositions and court
+mapp,May I approach the witness?,Depositions and court
+lrr,Let the record reflect that,Depositions and court
+rtq,Could you repeat the question?,Depositions and court
+lgj,ladies and gentlemen of the jury,Depositions and court
+brdt,beyond a reasonable doubt,Depositions and court
+poev,preponderance of the evidence,Depositions and court
+ccev,clear and convincing evidence,Depositions and court
+mlim,motion in limine,Depositions and court
+pbc,probable cause,Depositions and court
+stpn,stipulation,Depositions and court
+affd,affidavit,Depositions and court
+intg,interrogatories,Depositions and court
+sbp,subpoena,Depositions and court
+wrec,"(Whereupon, a brief recess was taken.)",Parentheticals
+wrft,"(Whereupon, a recess was taken from [start] to [end].)",Parentheticals
+wlun,"(Whereupon, a lunch recess was taken.)",Parentheticals
+wswn,"(Whereupon, the witness was sworn.)",Parentheticals
+wexh,"(Whereupon, Exhibit [number] was marked for identification.)",Parentheticals
+wrcv,"(Whereupon, Exhibit [number] was received in evidence.)",Parentheticals
+wotr,"(Whereupon, a discussion was held off the record.)",Parentheticals
+wsdb,"(Whereupon, a sidebar conference was held.)",Parentheticals
+wrqb,"(Whereupon, the record was read back.)",Parentheticals
+wdoc,(Witness reviews document.),Parentheticals
+wjin,"(Whereupon, the jury entered the courtroom.)",Parentheticals
+wjout,"(Whereupon, the jury left the courtroom.)",Parentheticals
+wcnl,"(Whereupon, the proceedings concluded at [time].)",Parentheticals
+dirx,DIRECT EXAMINATION,Examination and court speakers
+crsx,CROSS-EXAMINATION,Examination and court speakers
+rdrx,REDIRECT EXAMINATION,Examination and court speakers
+rcrx,RECROSS-EXAMINATION,Examination and court speakers
+exmn,EXAMINATION,Examination and court speakers
+bymr,BY MR. [name]:,Examination and court speakers
+byms,BY MS. [name]:,Examination and court speakers
+mrn,MR. [name]:,Examination and court speakers
+msn,MS. [name]:,Examination and court speakers
+tclk,THE CLERK:,Examination and court speakers
+tblf,THE BAILIFF:,Examination and court speakers
+trpt,THE REPORTER:,Examination and court speakers
+tvid,THE VIDEOGRAPHER:,Examination and court speakers
+tintp,THE INTERPRETER:,Examination and court speakers
+tdef,THE DEFENDANT:,Examination and court speakers
+tjur,THE JUROR:,Examination and court speakers
 ina,[inaudible],Marks and speakers
 unt,[unintelligible],Marks and speakers
 xt,[crosstalk],Marks and speakers

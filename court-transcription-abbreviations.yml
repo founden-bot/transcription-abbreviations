@@ -1,0 +1,575 @@
+# 141 abbreviations for court transcription, for espanso. https://slashtype.co/text-expander-for-court-transcription
+matches:
+  # Depositions and court
+  - trigger: "plf"
+    replace: "plaintiff"
+    word: true
+    propagate_case: true
+  - trigger: "plfs"
+    replace: "plaintiffs"
+    word: true
+    propagate_case: true
+  - trigger: "dft"
+    replace: "defendant"
+    word: true
+    propagate_case: true
+  - trigger: "dfts"
+    replace: "defendants"
+    word: true
+    propagate_case: true
+  - trigger: "atty"
+    replace: "attorney"
+    word: true
+    propagate_case: true
+  - trigger: "attys"
+    replace: "attorneys"
+    word: true
+    propagate_case: true
+  - trigger: "ocl"
+    replace: "opposing counsel"
+    word: true
+    propagate_case: true
+  - trigger: "wtn"
+    replace: "witness"
+    word: true
+    propagate_case: true
+  - trigger: "crpt"
+    replace: "court reporter"
+    word: true
+    propagate_case: true
+  - trigger: "tct"
+    replace: "THE COURT:"
+    word: true
+    propagate_case: true
+  - trigger: "twn"
+    replace: "THE WITNESS:"
+    word: true
+    propagate_case: true
+  - trigger: "yh"
+    replace: "Your Honor"
+    word: true
+    propagate_case: true
+  - trigger: "dpn"
+    replace: "deposition"
+    word: true
+    propagate_case: true
+  - trigger: "exh"
+    replace: "Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "ptx"
+    replace: "Plaintiff's Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "dfx"
+    replace: "Defendant's Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "objf"
+    replace: "Objection. Form."
+    word: true
+    propagate_case: true
+  - trigger: "objl"
+    replace: "Objection. Leading."
+    word: true
+    propagate_case: true
+  - trigger: "objh"
+    replace: "Objection. Hearsay."
+    word: true
+    propagate_case: true
+  - trigger: "objr"
+    replace: "Objection. Relevance."
+    word: true
+    propagate_case: true
+  - trigger: "objs"
+    replace: "Objection. Calls for speculation."
+    word: true
+    propagate_case: true
+  - trigger: "obja"
+    replace: "Objection. Asked and answered."
+    word: true
+    propagate_case: true
+  - trigger: "objv"
+    replace: "Objection. Vague and ambiguous."
+    word: true
+    propagate_case: true
+  - trigger: "objc"
+    replace: "Objection. Compound."
+    word: true
+    propagate_case: true
+  - trigger: "objn"
+    replace: "Objection. Nonresponsive."
+    word: true
+    propagate_case: true
+  - trigger: "objm"
+    replace: "Objection. Mischaracterizes the testimony."
+    word: true
+    propagate_case: true
+  - trigger: "objg"
+    replace: "Objection. Argumentative."
+    word: true
+    propagate_case: true
+  - trigger: "objo"
+    replace: "Objection. Calls for a legal conclusion."
+    word: true
+    propagate_case: true
+  - trigger: "objx"
+    replace: "Objection. Beyond the scope."
+    word: true
+    propagate_case: true
+  - trigger: "objd"
+    replace: "Objection. Assumes facts not in evidence."
+    word: true
+    propagate_case: true
+  - trigger: "lfnd"
+    replace: "Lacks foundation."
+    word: true
+    propagate_case: true
+  - trigger: "mts"
+    replace: "Move to strike."
+    word: true
+    propagate_case: true
+  - trigger: "dyr"
+    replace: "do you recall"
+    word: true
+    propagate_case: true
+  - trigger: "dyk"
+    replace: "do you know"
+    word: true
+    propagate_case: true
+  - trigger: "dyh"
+    replace: "do you have"
+    word: true
+    propagate_case: true
+  - trigger: "dyu"
+    replace: "do you understand"
+    word: true
+    propagate_case: true
+  - trigger: "idr"
+    replace: "I don't recall"
+    word: true
+    propagate_case: true
+  - trigger: "idk"
+    replace: "I don't know"
+    word: true
+    propagate_case: true
+  - trigger: "bomk"
+    replace: "to the best of my knowledge"
+    word: true
+    propagate_case: true
+  - trigger: "bomr"
+    replace: "to the best of my recollection"
+    word: true
+    propagate_case: true
+  - trigger: "rdmc"
+    replace: "reasonable degree of medical certainty"
+    word: true
+    propagate_case: true
+  - trigger: "itc"
+    replace: "is that correct"
+    word: true
+    propagate_case: true
+  - trigger: "att"
+    replace: "at that time"
+    word: true
+    propagate_case: true
+  - trigger: "wyps"
+    replace: "Would you please state your name for the record?"
+    word: true
+    propagate_case: true
+  - trigger: "hbds"
+    replace: "having been duly sworn"
+    word: true
+    propagate_case: true
+  - trigger: "otr"
+    replace: "off the record"
+    word: true
+    propagate_case: true
+  - trigger: "botr"
+    replace: "back on the record"
+    word: true
+    propagate_case: true
+  - trigger: "msj"
+    replace: "motion for summary judgment"
+    word: true
+    propagate_case: true
+  - trigger: "mtd"
+    replace: "motion to dismiss"
+    word: true
+    propagate_case: true
+  - trigger: "tro"
+    replace: "temporary restraining order"
+    word: true
+    propagate_case: true
+  - trigger: "nfq"
+    replace: "No further questions."
+    word: true
+    propagate_case: true
+  - trigger: "nfh"
+    replace: "Nothing further, Your Honor."
+    word: true
+    propagate_case: true
+  - trigger: "pwt"
+    replace: "Pass the witness."
+    word: true
+    propagate_case: true
+  - trigger: "sust"
+    replace: "Sustained."
+    word: true
+    propagate_case: true
+  - trigger: "ovrl"
+    replace: "Overruled."
+    word: true
+    propagate_case: true
+  - trigger: "mapp"
+    replace: "May I approach the witness?"
+    word: true
+    propagate_case: true
+  - trigger: "lrr"
+    replace: "Let the record reflect that"
+    word: true
+    propagate_case: true
+  - trigger: "rtq"
+    replace: "Could you repeat the question?"
+    word: true
+    propagate_case: true
+  - trigger: "lgj"
+    replace: "ladies and gentlemen of the jury"
+    word: true
+    propagate_case: true
+  - trigger: "brdt"
+    replace: "beyond a reasonable doubt"
+    word: true
+    propagate_case: true
+  - trigger: "poev"
+    replace: "preponderance of the evidence"
+    word: true
+    propagate_case: true
+  - trigger: "ccev"
+    replace: "clear and convincing evidence"
+    word: true
+    propagate_case: true
+  - trigger: "mlim"
+    replace: "motion in limine"
+    word: true
+    propagate_case: true
+  - trigger: "pbc"
+    replace: "probable cause"
+    word: true
+    propagate_case: true
+  - trigger: "stpn"
+    replace: "stipulation"
+    word: true
+    propagate_case: true
+  - trigger: "affd"
+    replace: "affidavit"
+    word: true
+    propagate_case: true
+  - trigger: "intg"
+    replace: "interrogatories"
+    word: true
+    propagate_case: true
+  - trigger: "sbp"
+    replace: "subpoena"
+    word: true
+    propagate_case: true
+
+  # Parentheticals
+  - trigger: "wrec"
+    replace: "(Whereupon, a brief recess was taken.)"
+    word: true
+    propagate_case: true
+  - trigger: "wrft"
+    replace: "(Whereupon, a recess was taken from [start] to [end].)"
+    word: true
+    propagate_case: true
+  - trigger: "wlun"
+    replace: "(Whereupon, a lunch recess was taken.)"
+    word: true
+    propagate_case: true
+  - trigger: "wswn"
+    replace: "(Whereupon, the witness was sworn.)"
+    word: true
+    propagate_case: true
+  - trigger: "wexh"
+    replace: "(Whereupon, Exhibit [number] was marked for identification.)"
+    word: true
+    propagate_case: true
+  - trigger: "wrcv"
+    replace: "(Whereupon, Exhibit [number] was received in evidence.)"
+    word: true
+    propagate_case: true
+  - trigger: "wotr"
+    replace: "(Whereupon, a discussion was held off the record.)"
+    word: true
+    propagate_case: true
+  - trigger: "wsdb"
+    replace: "(Whereupon, a sidebar conference was held.)"
+    word: true
+    propagate_case: true
+  - trigger: "wrqb"
+    replace: "(Whereupon, the record was read back.)"
+    word: true
+    propagate_case: true
+  - trigger: "wdoc"
+    replace: "(Witness reviews document.)"
+    word: true
+    propagate_case: true
+  - trigger: "wjin"
+    replace: "(Whereupon, the jury entered the courtroom.)"
+    word: true
+    propagate_case: true
+  - trigger: "wjout"
+    replace: "(Whereupon, the jury left the courtroom.)"
+    word: true
+    propagate_case: true
+  - trigger: "wcnl"
+    replace: "(Whereupon, the proceedings concluded at [time].)"
+    word: true
+    propagate_case: true
+
+  # Examination and court speakers
+  - trigger: "dirx"
+    replace: "DIRECT EXAMINATION"
+    word: true
+    propagate_case: true
+  - trigger: "crsx"
+    replace: "CROSS-EXAMINATION"
+    word: true
+    propagate_case: true
+  - trigger: "rdrx"
+    replace: "REDIRECT EXAMINATION"
+    word: true
+    propagate_case: true
+  - trigger: "rcrx"
+    replace: "RECROSS-EXAMINATION"
+    word: true
+    propagate_case: true
+  - trigger: "exmn"
+    replace: "EXAMINATION"
+    word: true
+    propagate_case: true
+  - trigger: "bymr"
+    replace: "BY MR. [name]:"
+    word: true
+    propagate_case: true
+  - trigger: "byms"
+    replace: "BY MS. [name]:"
+    word: true
+    propagate_case: true
+  - trigger: "mrn"
+    replace: "MR. [name]:"
+    word: true
+    propagate_case: true
+  - trigger: "msn"
+    replace: "MS. [name]:"
+    word: true
+    propagate_case: true
+  - trigger: "tclk"
+    replace: "THE CLERK:"
+    word: true
+    propagate_case: true
+  - trigger: "tblf"
+    replace: "THE BAILIFF:"
+    word: true
+    propagate_case: true
+  - trigger: "trpt"
+    replace: "THE REPORTER:"
+    word: true
+    propagate_case: true
+  - trigger: "tvid"
+    replace: "THE VIDEOGRAPHER:"
+    word: true
+    propagate_case: true
+  - trigger: "tintp"
+    replace: "THE INTERPRETER:"
+    word: true
+    propagate_case: true
+  - trigger: "tdef"
+    replace: "THE DEFENDANT:"
+    word: true
+    propagate_case: true
+  - trigger: "tjur"
+    replace: "THE JUROR:"
+    word: true
+    propagate_case: true
+
+  # Marks and speakers
+  - trigger: "ina"
+    replace: "[inaudible]"
+    word: true
+    propagate_case: true
+  - trigger: "unt"
+    replace: "[unintelligible]"
+    word: true
+    propagate_case: true
+  - trigger: "xt"
+    replace: "[crosstalk]"
+    word: true
+    propagate_case: true
+  - trigger: "ovl"
+    replace: "[overlapping speakers]"
+    word: true
+    propagate_case: true
+  - trigger: "lgh"
+    replace: "[laughter]"
+    word: true
+    propagate_case: true
+  - trigger: "pse"
+    replace: "[pause]"
+    word: true
+    propagate_case: true
+  - trigger: "phn"
+    replace: "[phonetic]"
+    word: true
+    propagate_case: true
+  - trigger: "bkn"
+    replace: "[background noise]"
+    word: true
+    propagate_case: true
+  - trigger: "nar"
+    replace: "[no audible response]"
+    word: true
+    propagate_case: true
+  - trigger: "eoa"
+    replace: "[end of audio]"
+    word: true
+    propagate_case: true
+  - trigger: "sp1"
+    replace: "Speaker 1:"
+    word: true
+    propagate_case: true
+  - trigger: "sp2"
+    replace: "Speaker 2:"
+    word: true
+    propagate_case: true
+  - trigger: "sp3"
+    replace: "Speaker 3:"
+    word: true
+    propagate_case: true
+  - trigger: "itvr"
+    replace: "Interviewer:"
+    word: true
+    propagate_case: true
+  - trigger: "itve"
+    replace: "Interviewee:"
+    word: true
+    propagate_case: true
+  - trigger: "mdr"
+    replace: "Moderator:"
+    word: true
+    propagate_case: true
+
+  # Everyday words
+  - trigger: "bc"
+    replace: "because"
+    word: true
+    propagate_case: true
+  - trigger: "abt"
+    replace: "about"
+    word: true
+    propagate_case: true
+  - trigger: "btn"
+    replace: "between"
+    word: true
+    propagate_case: true
+  - trigger: "wo"
+    replace: "without"
+    word: true
+    propagate_case: true
+  - trigger: "govt"
+    replace: "government"
+    word: true
+    propagate_case: true
+  - trigger: "mgmt"
+    replace: "management"
+    word: true
+    propagate_case: true
+  - trigger: "devt"
+    replace: "development"
+    word: true
+    propagate_case: true
+  - trigger: "esp"
+    replace: "especially"
+    word: true
+    propagate_case: true
+  - trigger: "ppl"
+    replace: "people"
+    word: true
+    propagate_case: true
+  - trigger: "smth"
+    replace: "something"
+    word: true
+    propagate_case: true
+  - trigger: "smn"
+    replace: "someone"
+    word: true
+    propagate_case: true
+  - trigger: "evth"
+    replace: "everything"
+    word: true
+    propagate_case: true
+  - trigger: "nthg"
+    replace: "nothing"
+    word: true
+    propagate_case: true
+  - trigger: "wld"
+    replace: "would"
+    word: true
+    propagate_case: true
+  - trigger: "cld"
+    replace: "could"
+    word: true
+    propagate_case: true
+  - trigger: "shd"
+    replace: "should"
+    word: true
+    propagate_case: true
+  - trigger: "hv"
+    replace: "have"
+    word: true
+    propagate_case: true
+  - trigger: "ykn"
+    replace: "you know"
+    word: true
+    propagate_case: true
+  - trigger: "imn"
+    replace: "I mean"
+    word: true
+    propagate_case: true
+  - trigger: "sof"
+    replace: "sort of"
+    word: true
+    propagate_case: true
+  - trigger: "kof"
+    replace: "kind of"
+    word: true
+    propagate_case: true
+  - trigger: "alo"
+    replace: "a lot of"
+    word: true
+    propagate_case: true
+  - trigger: "itof"
+    replace: "in terms of"
+    word: true
+    propagate_case: true
+  - trigger: "wrt"
+    replace: "with regard to"
+    word: true
+    propagate_case: true
+  - trigger: "iow"
+    replace: "in other words"
+    word: true
+    propagate_case: true
+  - trigger: "otoh"
+    replace: "on the other hand"
+    word: true
+    propagate_case: true
+  - trigger: "fe"
+    replace: "for example"
+    word: true
+    propagate_case: true
+  - trigger: "eo"
+    replace: "each other"
+    word: true
+    propagate_case: true
