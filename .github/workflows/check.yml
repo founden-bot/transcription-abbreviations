@@ -14,7 +14,6 @@ jobs:
         run: |
           @'
           #Requires AutoHotkey v2.0
-          #Include transcription-abbreviations.ahk
           box := Gui()
           field := box.AddEdit("w600")
           box.Show()
@@ -22,12 +21,19 @@ jobs:
           field.Focus()
           SendLevel 1
           SetKeyDelay 30, 10
-          SendEvent "Pt has ptosis and a hx of htn, dm2. idr, ina then"
-          Sleep 1500
+          for word in StrSplit("Pt has ptosis and a hx of htn, dm2. idr, ina then", " ") {
+              SendEvent "{Text}" (A_Index > 1 ? " " : "") word
+              Sleep 400
+          }
+          Sleep 600
           FileAppend field.Value, "typed.txt", "UTF-8"
           ExitApp
           '@ | Set-Content typing.ahk
           $ahk = (Get-ChildItem "$env:ProgramFiles\AutoHotkey" -Recurse -Filter AutoHotkey64.exe | Select-Object -First 1).FullName
+          $list = Start-Process $ahk -ArgumentList '/ErrorStdOut', 'transcription-abbreviations.ahk' -NoNewWindow -RedirectStandardError list.txt -PassThru
+          Start-Sleep 3
+          Get-Content list.txt
+          if ($list.HasExited) { "The script stopped by itself"; exit 1 }
           Start-Process $ahk -ArgumentList '/ErrorStdOut', 'typing.ahk' -NoNewWindow -RedirectStandardError errors.txt -Wait
           Get-Content errors.txt
           $typed = Get-Content typed.txt -Raw
