@@ -1,0 +1,933 @@
+# 229 abbreviations for transcription, for espanso. https://slashtype.co/text-expander-for-medical-transcription
+matches:
+  # Medical history and symptoms
+  - trigger: "pt"
+    replace: "patient"
+    word: true
+    propagate_case: true
+  - trigger: "pts"
+    replace: "patients"
+    word: true
+    propagate_case: true
+  - trigger: "hx"
+    replace: "history"
+    word: true
+    propagate_case: true
+  - trigger: "dx"
+    replace: "diagnosis"
+    word: true
+    propagate_case: true
+  - trigger: "ddx"
+    replace: "differential diagnosis"
+    word: true
+    propagate_case: true
+  - trigger: "sx"
+    replace: "symptoms"
+    word: true
+    propagate_case: true
+  - trigger: "tx"
+    replace: "treatment"
+    word: true
+    propagate_case: true
+  - trigger: "rx"
+    replace: "prescription"
+    word: true
+    propagate_case: true
+  - trigger: "fx"
+    replace: "fracture"
+    word: true
+    propagate_case: true
+  - trigger: "bx"
+    replace: "biopsy"
+    word: true
+    propagate_case: true
+  - trigger: "fup"
+    replace: "follow-up"
+    word: true
+    propagate_case: true
+  - trigger: "yom"
+    replace: "year-old male"
+    word: true
+    propagate_case: true
+  - trigger: "yof"
+    replace: "year-old female"
+    word: true
+    propagate_case: true
+  - trigger: "cc"
+    replace: "chief complaint"
+    word: true
+    propagate_case: true
+  - trigger: "hpi"
+    replace: "history of present illness"
+    word: true
+    propagate_case: true
+  - trigger: "pmh"
+    replace: "past medical history"
+    word: true
+    propagate_case: true
+  - trigger: "psh"
+    replace: "past surgical history"
+    word: true
+    propagate_case: true
+  - trigger: "fhx"
+    replace: "family history"
+    word: true
+    propagate_case: true
+  - trigger: "shx"
+    replace: "social history"
+    word: true
+    propagate_case: true
+  - trigger: "ros"
+    replace: "review of systems"
+    word: true
+    propagate_case: true
+  - trigger: "shob"
+    replace: "shortness of breath"
+    word: true
+    propagate_case: true
+  - trigger: "doex"
+    replace: "dyspnea on exertion"
+    word: true
+    propagate_case: true
+  - trigger: "pnd"
+    replace: "paroxysmal nocturnal dyspnea"
+    word: true
+    propagate_case: true
+  - trigger: "cp"
+    replace: "chest pain"
+    word: true
+    propagate_case: true
+  - trigger: "nv"
+    replace: "nausea and vomiting"
+    word: true
+    propagate_case: true
+  - trigger: "nvd"
+    replace: "nausea, vomiting, and diarrhea"
+    word: true
+    propagate_case: true
+  - trigger: "loc"
+    replace: "loss of consciousness"
+    word: true
+    propagate_case: true
+  - trigger: "lmp"
+    replace: "last menstrual period"
+    word: true
+    propagate_case: true
+  - trigger: "phx"
+    replace: "The patient has a history of"
+    word: true
+    propagate_case: true
+  - trigger: "prp"
+    replace: "The patient reports"
+    word: true
+    propagate_case: true
+  - trigger: "pdn"
+    replace: "The patient denies"
+    word: true
+    propagate_case: true
+  - trigger: "rosn"
+    replace: "All other systems were reviewed and are negative."
+    word: true
+    propagate_case: true
+
+  # Medical examination
+  - trigger: "pex"
+    replace: "physical examination"
+    word: true
+    propagate_case: true
+  - trigger: "vss"
+    replace: "vital signs stable"
+    word: true
+    propagate_case: true
+  - trigger: "wdwn"
+    replace: "well-developed, well-nourished"
+    word: true
+    propagate_case: true
+  - trigger: "nad"
+    replace: "no acute distress"
+    word: true
+    propagate_case: true
+  - trigger: "aox3"
+    replace: "alert and oriented times three"
+    word: true
+    propagate_case: true
+  - trigger: "ncat"
+    replace: "normocephalic and atraumatic"
+    word: true
+    propagate_case: true
+  - trigger: "perrla"
+    replace: "pupils equal, round, and reactive to light and accommodation"
+    word: true
+    propagate_case: true
+  - trigger: "eomi"
+    replace: "extraocular movements intact"
+    word: true
+    propagate_case: true
+  - trigger: "mmm"
+    replace: "moist mucous membranes"
+    word: true
+    propagate_case: true
+  - trigger: "jvd"
+    replace: "jugular venous distention"
+    word: true
+    propagate_case: true
+  - trigger: "ctab"
+    replace: "clear to auscultation bilaterally"
+    word: true
+    propagate_case: true
+  - trigger: "rrr"
+    replace: "regular rate and rhythm"
+    word: true
+    propagate_case: true
+  - trigger: "mrg"
+    replace: "murmurs, rubs, or gallops"
+    word: true
+    propagate_case: true
+  - trigger: "sntnd"
+    replace: "soft, nontender, and nondistended"
+    word: true
+    propagate_case: true
+  - trigger: "nbs"
+    replace: "normoactive bowel sounds"
+    word: true
+    propagate_case: true
+  - trigger: "hsm"
+    replace: "hepatosplenomegaly"
+    word: true
+    propagate_case: true
+  - trigger: "cvat"
+    replace: "costovertebral angle tenderness"
+    word: true
+    propagate_case: true
+  - trigger: "rom"
+    replace: "range of motion"
+    word: true
+    propagate_case: true
+  - trigger: "dtrs"
+    replace: "deep tendon reflexes"
+    word: true
+    propagate_case: true
+  - trigger: "cce"
+    replace: "clubbing, cyanosis, or edema"
+    word: true
+    propagate_case: true
+  - trigger: "wnl"
+    replace: "within normal limits"
+    word: true
+    propagate_case: true
+
+  # Medical conditions
+  - trigger: "htn"
+    replace: "hypertension"
+    word: true
+    propagate_case: true
+  - trigger: "hld"
+    replace: "hyperlipidemia"
+    word: true
+    propagate_case: true
+  - trigger: "dm1"
+    replace: "type 1 diabetes mellitus"
+    word: true
+    propagate_case: true
+  - trigger: "dm2"
+    replace: "type 2 diabetes mellitus"
+    word: true
+    propagate_case: true
+  - trigger: "cad"
+    replace: "coronary artery disease"
+    word: true
+    propagate_case: true
+  - trigger: "chf"
+    replace: "congestive heart failure"
+    word: true
+    propagate_case: true
+  - trigger: "copd"
+    replace: "chronic obstructive pulmonary disease"
+    word: true
+    propagate_case: true
+  - trigger: "ckd"
+    replace: "chronic kidney disease"
+    word: true
+    propagate_case: true
+  - trigger: "esrd"
+    replace: "end-stage renal disease"
+    word: true
+    propagate_case: true
+  - trigger: "aki"
+    replace: "acute kidney injury"
+    word: true
+    propagate_case: true
+  - trigger: "afib"
+    replace: "atrial fibrillation"
+    word: true
+    propagate_case: true
+  - trigger: "mi"
+    replace: "myocardial infarction"
+    word: true
+    propagate_case: true
+  - trigger: "cva"
+    replace: "cerebrovascular accident"
+    word: true
+    propagate_case: true
+  - trigger: "tia"
+    replace: "transient ischemic attack"
+    word: true
+    propagate_case: true
+  - trigger: "dvt"
+    replace: "deep vein thrombosis"
+    word: true
+    propagate_case: true
+  - trigger: "pemb"
+    replace: "pulmonary embolism"
+    word: true
+    propagate_case: true
+  - trigger: "gerd"
+    replace: "gastroesophageal reflux disease"
+    word: true
+    propagate_case: true
+  - trigger: "ibs"
+    replace: "irritable bowel syndrome"
+    word: true
+    propagate_case: true
+  - trigger: "ibd"
+    replace: "inflammatory bowel disease"
+    word: true
+    propagate_case: true
+  - trigger: "uti"
+    replace: "urinary tract infection"
+    word: true
+    propagate_case: true
+  - trigger: "uri"
+    replace: "upper respiratory infection"
+    word: true
+    propagate_case: true
+  - trigger: "osa"
+    replace: "obstructive sleep apnea"
+    word: true
+    propagate_case: true
+  - trigger: "bph"
+    replace: "benign prostatic hyperplasia"
+    word: true
+    propagate_case: true
+  - trigger: "djd"
+    replace: "degenerative joint disease"
+    word: true
+    propagate_case: true
+  - trigger: "ddd"
+    replace: "degenerative disc disease"
+    word: true
+    propagate_case: true
+  - trigger: "oa"
+    replace: "osteoarthritis"
+    word: true
+    propagate_case: true
+  - trigger: "ra"
+    replace: "rheumatoid arthritis"
+    word: true
+    propagate_case: true
+  - trigger: "mrsa"
+    replace: "methicillin-resistant Staphylococcus aureus"
+    word: true
+    propagate_case: true
+  - trigger: "mdd"
+    replace: "major depressive disorder"
+    word: true
+    propagate_case: true
+  - trigger: "gad"
+    replace: "generalized anxiety disorder"
+    word: true
+    propagate_case: true
+  - trigger: "ptsd"
+    replace: "posttraumatic stress disorder"
+    word: true
+    propagate_case: true
+  - trigger: "adhd"
+    replace: "attention-deficit/hyperactivity disorder"
+    word: true
+    propagate_case: true
+  - trigger: "tbi"
+    replace: "traumatic brain injury"
+    word: true
+    propagate_case: true
+
+  # Medical tests and procedures
+  - trigger: "ekg"
+    replace: "electrocardiogram"
+    word: true
+    propagate_case: true
+  - trigger: "eeg"
+    replace: "electroencephalogram"
+    word: true
+    propagate_case: true
+  - trigger: "cxr"
+    replace: "chest x-ray"
+    word: true
+    propagate_case: true
+  - trigger: "mri"
+    replace: "magnetic resonance imaging"
+    word: true
+    propagate_case: true
+  - trigger: "cbc"
+    replace: "complete blood count"
+    word: true
+    propagate_case: true
+  - trigger: "bmp"
+    replace: "basic metabolic panel"
+    word: true
+    propagate_case: true
+  - trigger: "cmp"
+    replace: "comprehensive metabolic panel"
+    word: true
+    propagate_case: true
+  - trigger: "lfts"
+    replace: "liver function tests"
+    word: true
+    propagate_case: true
+  - trigger: "tsh"
+    replace: "thyroid-stimulating hormone"
+    word: true
+    propagate_case: true
+  - trigger: "hba1c"
+    replace: "hemoglobin A1c"
+    word: true
+    propagate_case: true
+  - trigger: "hgb"
+    replace: "hemoglobin"
+    word: true
+    propagate_case: true
+  - trigger: "hct"
+    replace: "hematocrit"
+    word: true
+    propagate_case: true
+  - trigger: "wbc"
+    replace: "white blood cell count"
+    word: true
+    propagate_case: true
+  - trigger: "inr"
+    replace: "international normalized ratio"
+    word: true
+    propagate_case: true
+  - trigger: "esr"
+    replace: "erythrocyte sedimentation rate"
+    word: true
+    propagate_case: true
+  - trigger: "crp"
+    replace: "C-reactive protein"
+    word: true
+    propagate_case: true
+  - trigger: "psa"
+    replace: "prostate-specific antigen"
+    word: true
+    propagate_case: true
+  - trigger: "abg"
+    replace: "arterial blood gas"
+    word: true
+    propagate_case: true
+  - trigger: "csf"
+    replace: "cerebrospinal fluid"
+    word: true
+    propagate_case: true
+  - trigger: "egd"
+    replace: "esophagogastroduodenoscopy"
+    word: true
+    propagate_case: true
+  - trigger: "cabg"
+    replace: "coronary artery bypass graft"
+    word: true
+    propagate_case: true
+  - trigger: "pci"
+    replace: "percutaneous coronary intervention"
+    word: true
+    propagate_case: true
+  - trigger: "tka"
+    replace: "total knee arthroplasty"
+    word: true
+    propagate_case: true
+  - trigger: "tha"
+    replace: "total hip arthroplasty"
+    word: true
+    propagate_case: true
+  - trigger: "orif"
+    replace: "open reduction and internal fixation"
+    word: true
+    propagate_case: true
+  - trigger: "lchole"
+    replace: "laparoscopic cholecystectomy"
+    word: true
+    propagate_case: true
+  - trigger: "geta"
+    replace: "general endotracheal anesthesia"
+    word: true
+    propagate_case: true
+  - trigger: "ebl"
+    replace: "estimated blood loss"
+    word: true
+    propagate_case: true
+  - trigger: "infc"
+    replace: "Informed consent was obtained."
+    word: true
+    propagate_case: true
+  - trigger: "rbad"
+    replace: "Risks, benefits, and alternatives were discussed."
+    word: true
+    propagate_case: true
+  - trigger: "pdsf"
+    replace: "prepped and draped in the usual sterile fashion"
+    word: true
+    propagate_case: true
+  - trigger: "tpw"
+    replace: "The patient tolerated the procedure well."
+    word: true
+    propagate_case: true
+  - trigger: "rrsc"
+    replace: "The patient was taken to the recovery room in stable condition."
+    word: true
+    propagate_case: true
+
+  # Medication and instructions
+  - trigger: "po"
+    replace: "by mouth"
+    word: true
+    propagate_case: true
+  - trigger: "prn"
+    replace: "as needed"
+    word: true
+    propagate_case: true
+  - trigger: "tid"
+    replace: "three times daily"
+    word: true
+    propagate_case: true
+  - trigger: "qid"
+    replace: "four times daily"
+    word: true
+    propagate_case: true
+  - trigger: "qam"
+    replace: "every morning"
+    word: true
+    propagate_case: true
+  - trigger: "qhs"
+    replace: "every night at bedtime"
+    word: true
+    propagate_case: true
+  - trigger: "q4h"
+    replace: "every 4 hours"
+    word: true
+    propagate_case: true
+  - trigger: "q6h"
+    replace: "every 6 hours"
+    word: true
+    propagate_case: true
+  - trigger: "q8h"
+    replace: "every 8 hours"
+    word: true
+    propagate_case: true
+  - trigger: "q12h"
+    replace: "every 12 hours"
+    word: true
+    propagate_case: true
+  - trigger: "otc"
+    replace: "over-the-counter"
+    word: true
+    propagate_case: true
+  - trigger: "nka"
+    replace: "no known allergies"
+    word: true
+    propagate_case: true
+  - trigger: "nkda"
+    replace: "no known drug allergies"
+    word: true
+    propagate_case: true
+  - trigger: "abx"
+    replace: "antibiotics"
+    word: true
+    propagate_case: true
+  - trigger: "nsaid"
+    replace: "nonsteroidal anti-inflammatory drug"
+    word: true
+    propagate_case: true
+  - trigger: "nsaids"
+    replace: "nonsteroidal anti-inflammatory drugs"
+    word: true
+    propagate_case: true
+  - trigger: "asa"
+    replace: "aspirin"
+    word: true
+    propagate_case: true
+  - trigger: "apap"
+    replace: "acetaminophen"
+    word: true
+    propagate_case: true
+  - trigger: "ntg"
+    replace: "nitroglycerin"
+    word: true
+    propagate_case: true
+  - trigger: "hctz"
+    replace: "hydrochlorothiazide"
+    word: true
+    propagate_case: true
+  - trigger: "rtc"
+    replace: "return to clinic"
+    word: true
+    propagate_case: true
+  - trigger: "dsc"
+    replace: "The patient was discharged in stable condition."
+    word: true
+    propagate_case: true
+  - trigger: "rted"
+    replace: "Return to the emergency department if symptoms worsen."
+    word: true
+    propagate_case: true
+
+  # Depositions and court
+  - trigger: "plf"
+    replace: "plaintiff"
+    word: true
+    propagate_case: true
+  - trigger: "plfs"
+    replace: "plaintiffs"
+    word: true
+    propagate_case: true
+  - trigger: "dft"
+    replace: "defendant"
+    word: true
+    propagate_case: true
+  - trigger: "dfts"
+    replace: "defendants"
+    word: true
+    propagate_case: true
+  - trigger: "atty"
+    replace: "attorney"
+    word: true
+    propagate_case: true
+  - trigger: "attys"
+    replace: "attorneys"
+    word: true
+    propagate_case: true
+  - trigger: "ocl"
+    replace: "opposing counsel"
+    word: true
+    propagate_case: true
+  - trigger: "wtn"
+    replace: "witness"
+    word: true
+    propagate_case: true
+  - trigger: "crpt"
+    replace: "court reporter"
+    word: true
+    propagate_case: true
+  - trigger: "tct"
+    replace: "THE COURT:"
+    word: true
+    propagate_case: true
+  - trigger: "twn"
+    replace: "THE WITNESS:"
+    word: true
+    propagate_case: true
+  - trigger: "yh"
+    replace: "Your Honor"
+    word: true
+    propagate_case: true
+  - trigger: "dpn"
+    replace: "deposition"
+    word: true
+    propagate_case: true
+  - trigger: "exh"
+    replace: "Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "ptx"
+    replace: "Plaintiff's Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "dfx"
+    replace: "Defendant's Exhibit"
+    word: true
+    propagate_case: true
+  - trigger: "objf"
+    replace: "Objection. Form."
+    word: true
+    propagate_case: true
+  - trigger: "objl"
+    replace: "Objection. Leading."
+    word: true
+    propagate_case: true
+  - trigger: "objh"
+    replace: "Objection. Hearsay."
+    word: true
+    propagate_case: true
+  - trigger: "objr"
+    replace: "Objection. Relevance."
+    word: true
+    propagate_case: true
+  - trigger: "objs"
+    replace: "Objection. Calls for speculation."
+    word: true
+    propagate_case: true
+  - trigger: "obja"
+    replace: "Objection. Asked and answered."
+    word: true
+    propagate_case: true
+  - trigger: "objv"
+    replace: "Objection. Vague and ambiguous."
+    word: true
+    propagate_case: true
+  - trigger: "lfnd"
+    replace: "Lacks foundation."
+    word: true
+    propagate_case: true
+  - trigger: "mts"
+    replace: "Move to strike."
+    word: true
+    propagate_case: true
+  - trigger: "dyr"
+    replace: "do you recall"
+    word: true
+    propagate_case: true
+  - trigger: "dyk"
+    replace: "do you know"
+    word: true
+    propagate_case: true
+  - trigger: "dyh"
+    replace: "do you have"
+    word: true
+    propagate_case: true
+  - trigger: "dyu"
+    replace: "do you understand"
+    word: true
+    propagate_case: true
+  - trigger: "idr"
+    replace: "I don't recall"
+    word: true
+    propagate_case: true
+  - trigger: "idk"
+    replace: "I don't know"
+    word: true
+    propagate_case: true
+  - trigger: "bomk"
+    replace: "to the best of my knowledge"
+    word: true
+    propagate_case: true
+  - trigger: "bomr"
+    replace: "to the best of my recollection"
+    word: true
+    propagate_case: true
+  - trigger: "rdmc"
+    replace: "reasonable degree of medical certainty"
+    word: true
+    propagate_case: true
+  - trigger: "itc"
+    replace: "is that correct"
+    word: true
+    propagate_case: true
+  - trigger: "att"
+    replace: "at that time"
+    word: true
+    propagate_case: true
+  - trigger: "wyps"
+    replace: "Would you please state your name for the record?"
+    word: true
+    propagate_case: true
+  - trigger: "hbds"
+    replace: "having been duly sworn"
+    word: true
+    propagate_case: true
+  - trigger: "otr"
+    replace: "off the record"
+    word: true
+    propagate_case: true
+  - trigger: "botr"
+    replace: "back on the record"
+    word: true
+    propagate_case: true
+  - trigger: "msj"
+    replace: "motion for summary judgment"
+    word: true
+    propagate_case: true
+  - trigger: "mtd"
+    replace: "motion to dismiss"
+    word: true
+    propagate_case: true
+  - trigger: "tro"
+    replace: "temporary restraining order"
+    word: true
+    propagate_case: true
+
+  # Marks and speakers
+  - trigger: "ina"
+    replace: "[inaudible]"
+    word: true
+    propagate_case: true
+  - trigger: "unt"
+    replace: "[unintelligible]"
+    word: true
+    propagate_case: true
+  - trigger: "xt"
+    replace: "[crosstalk]"
+    word: true
+    propagate_case: true
+  - trigger: "ovl"
+    replace: "[overlapping speakers]"
+    word: true
+    propagate_case: true
+  - trigger: "lgh"
+    replace: "[laughter]"
+    word: true
+    propagate_case: true
+  - trigger: "pse"
+    replace: "[pause]"
+    word: true
+    propagate_case: true
+  - trigger: "phn"
+    replace: "[phonetic]"
+    word: true
+    propagate_case: true
+  - trigger: "bkn"
+    replace: "[background noise]"
+    word: true
+    propagate_case: true
+  - trigger: "nar"
+    replace: "[no audible response]"
+    word: true
+    propagate_case: true
+  - trigger: "eoa"
+    replace: "[end of audio]"
+    word: true
+    propagate_case: true
+  - trigger: "sp1"
+    replace: "Speaker 1:"
+    word: true
+    propagate_case: true
+  - trigger: "sp2"
+    replace: "Speaker 2:"
+    word: true
+    propagate_case: true
+  - trigger: "sp3"
+    replace: "Speaker 3:"
+    word: true
+    propagate_case: true
+  - trigger: "itvr"
+    replace: "Interviewer:"
+    word: true
+    propagate_case: true
+  - trigger: "itve"
+    replace: "Interviewee:"
+    word: true
+    propagate_case: true
+  - trigger: "mdr"
+    replace: "Moderator:"
+    word: true
+    propagate_case: true
+
+  # Everyday words
+  - trigger: "bc"
+    replace: "because"
+    word: true
+    propagate_case: true
+  - trigger: "abt"
+    replace: "about"
+    word: true
+    propagate_case: true
+  - trigger: "btn"
+    replace: "between"
+    word: true
+    propagate_case: true
+  - trigger: "wo"
+    replace: "without"
+    word: true
+    propagate_case: true
+  - trigger: "govt"
+    replace: "government"
+    word: true
+    propagate_case: true
+  - trigger: "mgmt"
+    replace: "management"
+    word: true
+    propagate_case: true
+  - trigger: "devt"
+    replace: "development"
+    word: true
+    propagate_case: true
+  - trigger: "esp"
+    replace: "especially"
+    word: true
+    propagate_case: true
+  - trigger: "ppl"
+    replace: "people"
+    word: true
+    propagate_case: true
+  - trigger: "smth"
+    replace: "something"
+    word: true
+    propagate_case: true
+  - trigger: "smn"
+    replace: "someone"
+    word: true
+    propagate_case: true
+  - trigger: "evth"
+    replace: "everything"
+    word: true
+    propagate_case: true
+  - trigger: "nthg"
+    replace: "nothing"
+    word: true
+    propagate_case: true
+  - trigger: "wld"
+    replace: "would"
+    word: true
+    propagate_case: true
+  - trigger: "cld"
+    replace: "could"
+    word: true
+    propagate_case: true
+  - trigger: "shd"
+    replace: "should"
+    word: true
+    propagate_case: true
+  - trigger: "hv"
+    replace: "have"
+    word: true
+    propagate_case: true
+  - trigger: "ykn"
+    replace: "you know"
+    word: true
+    propagate_case: true
+  - trigger: "imn"
+    replace: "I mean"
+    word: true
+    propagate_case: true
+  - trigger: "sof"
+    replace: "sort of"
+    word: true
+    propagate_case: true
+  - trigger: "kof"
+    replace: "kind of"
+    word: true
+    propagate_case: true
+  - trigger: "alo"
+    replace: "a lot of"
+    word: true
+    propagate_case: true
+  - trigger: "itof"
+    replace: "in terms of"
+    word: true
+    propagate_case: true
+  - trigger: "wrt"
+    replace: "with regard to"
+    word: true
+    propagate_case: true
+  - trigger: "iow"
+    replace: "in other words"
+    word: true
+    propagate_case: true
+  - trigger: "otoh"
+    replace: "on the other hand"
+    word: true
+    propagate_case: true
+  - trigger: "fe"
+    replace: "for example"
+    word: true
+    propagate_case: true
+  - trigger: "eo"
+    replace: "each other"
+    word: true
+    propagate_case: true

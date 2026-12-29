@@ -1,0 +1,230 @@
+abbreviation,text,group
+pt,patient,Medical history and symptoms
+pts,patients,Medical history and symptoms
+hx,history,Medical history and symptoms
+dx,diagnosis,Medical history and symptoms
+ddx,differential diagnosis,Medical history and symptoms
+sx,symptoms,Medical history and symptoms
+tx,treatment,Medical history and symptoms
+rx,prescription,Medical history and symptoms
+fx,fracture,Medical history and symptoms
+bx,biopsy,Medical history and symptoms
+fup,follow-up,Medical history and symptoms
+yom,year-old male,Medical history and symptoms
+yof,year-old female,Medical history and symptoms
+cc,chief complaint,Medical history and symptoms
+hpi,history of present illness,Medical history and symptoms
+pmh,past medical history,Medical history and symptoms
+psh,past surgical history,Medical history and symptoms
+fhx,family history,Medical history and symptoms
+shx,social history,Medical history and symptoms
+ros,review of systems,Medical history and symptoms
+shob,shortness of breath,Medical history and symptoms
+doex,dyspnea on exertion,Medical history and symptoms
+pnd,paroxysmal nocturnal dyspnea,Medical history and symptoms
+cp,chest pain,Medical history and symptoms
+nv,nausea and vomiting,Medical history and symptoms
+nvd,"nausea, vomiting, and diarrhea",Medical history and symptoms
+loc,loss of consciousness,Medical history and symptoms
+lmp,last menstrual period,Medical history and symptoms
+phx,The patient has a history of,Medical history and symptoms
+prp,The patient reports,Medical history and symptoms
+pdn,The patient denies,Medical history and symptoms
+rosn,All other systems were reviewed and are negative.,Medical history and symptoms
+pex,physical examination,Medical examination
+vss,vital signs stable,Medical examination
+wdwn,"well-developed, well-nourished",Medical examination
+nad,no acute distress,Medical examination
+aox3,alert and oriented times three,Medical examination
+ncat,normocephalic and atraumatic,Medical examination
+perrla,"pupils equal, round, and reactive to light and accommodation",Medical examination
+eomi,extraocular movements intact,Medical examination
+mmm,moist mucous membranes,Medical examination
+jvd,jugular venous distention,Medical examination
+ctab,clear to auscultation bilaterally,Medical examination
+rrr,regular rate and rhythm,Medical examination
+mrg,"murmurs, rubs, or gallops",Medical examination
+sntnd,"soft, nontender, and nondistended",Medical examination
+nbs,normoactive bowel sounds,Medical examination
+hsm,hepatosplenomegaly,Medical examination
+cvat,costovertebral angle tenderness,Medical examination
+rom,range of motion,Medical examination
+dtrs,deep tendon reflexes,Medical examination
+cce,"clubbing, cyanosis, or edema",Medical examination
+wnl,within normal limits,Medical examination
+htn,hypertension,Medical conditions
+hld,hyperlipidemia,Medical conditions
+dm1,type 1 diabetes mellitus,Medical conditions
+dm2,type 2 diabetes mellitus,Medical conditions
+cad,coronary artery disease,Medical conditions
+chf,congestive heart failure,Medical conditions
+copd,chronic obstructive pulmonary disease,Medical conditions
+ckd,chronic kidney disease,Medical conditions
+esrd,end-stage renal disease,Medical conditions
+aki,acute kidney injury,Medical conditions
+afib,atrial fibrillation,Medical conditions
+mi,myocardial infarction,Medical conditions
+cva,cerebrovascular accident,Medical conditions
+tia,transient ischemic attack,Medical conditions
+dvt,deep vein thrombosis,Medical conditions
+pemb,pulmonary embolism,Medical conditions
+gerd,gastroesophageal reflux disease,Medical conditions
+ibs,irritable bowel syndrome,Medical conditions
+ibd,inflammatory bowel disease,Medical conditions
+uti,urinary tract infection,Medical conditions
+uri,upper respiratory infection,Medical conditions
+osa,obstructive sleep apnea,Medical conditions
+bph,benign prostatic hyperplasia,Medical conditions
+djd,degenerative joint disease,Medical conditions
+ddd,degenerative disc disease,Medical conditions
+oa,osteoarthritis,Medical conditions
+ra,rheumatoid arthritis,Medical conditions
+mrsa,methicillin-resistant Staphylococcus aureus,Medical conditions
+mdd,major depressive disorder,Medical conditions
+gad,generalized anxiety disorder,Medical conditions
+ptsd,posttraumatic stress disorder,Medical conditions
+adhd,attention-deficit/hyperactivity disorder,Medical conditions
+tbi,traumatic brain injury,Medical conditions
+ekg,electrocardiogram,Medical tests and procedures
+eeg,electroencephalogram,Medical tests and procedures
+cxr,chest x-ray,Medical tests and procedures
+mri,magnetic resonance imaging,Medical tests and procedures
+cbc,complete blood count,Medical tests and procedures
+bmp,basic metabolic panel,Medical tests and procedures
+cmp,comprehensive metabolic panel,Medical tests and procedures
+lfts,liver function tests,Medical tests and procedures
+tsh,thyroid-stimulating hormone,Medical tests and procedures
+hba1c,hemoglobin A1c,Medical tests and procedures
+hgb,hemoglobin,Medical tests and procedures
+hct,hematocrit,Medical tests and procedures
+wbc,white blood cell count,Medical tests and procedures
+inr,international normalized ratio,Medical tests and procedures
+esr,erythrocyte sedimentation rate,Medical tests and procedures
+crp,C-reactive protein,Medical tests and procedures
+psa,prostate-specific antigen,Medical tests and procedures
+abg,arterial blood gas,Medical tests and procedures
+csf,cerebrospinal fluid,Medical tests and procedures
+egd,esophagogastroduodenoscopy,Medical tests and procedures
+cabg,coronary artery bypass graft,Medical tests and procedures
+pci,percutaneous coronary intervention,Medical tests and procedures
+tka,total knee arthroplasty,Medical tests and procedures
+tha,total hip arthroplasty,Medical tests and procedures
+orif,open reduction and internal fixation,Medical tests and procedures
+lchole,laparoscopic cholecystectomy,Medical tests and procedures
+geta,general endotracheal anesthesia,Medical tests and procedures
+ebl,estimated blood loss,Medical tests and procedures
+infc,Informed consent was obtained.,Medical tests and procedures
+rbad,"Risks, benefits, and alternatives were discussed.",Medical tests and procedures
+pdsf,prepped and draped in the usual sterile fashion,Medical tests and procedures
+tpw,The patient tolerated the procedure well.,Medical tests and procedures
+rrsc,The patient was taken to the recovery room in stable condition.,Medical tests and procedures
+po,by mouth,Medication and instructions
+prn,as needed,Medication and instructions
+tid,three times daily,Medication and instructions
+qid,four times daily,Medication and instructions
+qam,every morning,Medication and instructions
+qhs,every night at bedtime,Medication and instructions
+q4h,every 4 hours,Medication and instructions
+q6h,every 6 hours,Medication and instructions
+q8h,every 8 hours,Medication and instructions
+q12h,every 12 hours,Medication and instructions
+otc,over-the-counter,Medication and instructions
+nka,no known allergies,Medication and instructions
+nkda,no known drug allergies,Medication and instructions
+abx,antibiotics,Medication and instructions
+nsaid,nonsteroidal anti-inflammatory drug,Medication and instructions
+nsaids,nonsteroidal anti-inflammatory drugs,Medication and instructions
+asa,aspirin,Medication and instructions
+apap,acetaminophen,Medication and instructions
+ntg,nitroglycerin,Medication and instructions
+hctz,hydrochlorothiazide,Medication and instructions
+rtc,return to clinic,Medication and instructions
+dsc,The patient was discharged in stable condition.,Medication and instructions
+rted,Return to the emergency department if symptoms worsen.,Medication and instructions
+plf,plaintiff,Depositions and court
+plfs,plaintiffs,Depositions and court
+dft,defendant,Depositions and court
+dfts,defendants,Depositions and court
+atty,attorney,Depositions and court
+attys,attorneys,Depositions and court
+ocl,opposing counsel,Depositions and court
+wtn,witness,Depositions and court
+crpt,court reporter,Depositions and court
+tct,THE COURT:,Depositions and court
+twn,THE WITNESS:,Depositions and court
+yh,Your Honor,Depositions and court
+dpn,deposition,Depositions and court
+exh,Exhibit,Depositions and court
+ptx,Plaintiff's Exhibit,Depositions and court
+dfx,Defendant's Exhibit,Depositions and court
+objf,Objection. Form.,Depositions and court
+objl,Objection. Leading.,Depositions and court
+objh,Objection. Hearsay.,Depositions and court
+objr,Objection. Relevance.,Depositions and court
+objs,Objection. Calls for speculation.,Depositions and court
+obja,Objection. Asked and answered.,Depositions and court
+objv,Objection. Vague and ambiguous.,Depositions and court
+lfnd,Lacks foundation.,Depositions and court
+mts,Move to strike.,Depositions and court
+dyr,do you recall,Depositions and court
+dyk,do you know,Depositions and court
+dyh,do you have,Depositions and court
+dyu,do you understand,Depositions and court
+idr,I don't recall,Depositions and court
+idk,I don't know,Depositions and court
+bomk,to the best of my knowledge,Depositions and court
+bomr,to the best of my recollection,Depositions and court
+rdmc,reasonable degree of medical certainty,Depositions and court
+itc,is that correct,Depositions and court
+att,at that time,Depositions and court
+wyps,Would you please state your name for the record?,Depositions and court
+hbds,having been duly sworn,Depositions and court
+otr,off the record,Depositions and court
+botr,back on the record,Depositions and court
+msj,motion for summary judgment,Depositions and court
+mtd,motion to dismiss,Depositions and court
+tro,temporary restraining order,Depositions and court
+ina,[inaudible],Marks and speakers
+unt,[unintelligible],Marks and speakers
+xt,[crosstalk],Marks and speakers
+ovl,[overlapping speakers],Marks and speakers
+lgh,[laughter],Marks and speakers
+pse,[pause],Marks and speakers
+phn,[phonetic],Marks and speakers
+bkn,[background noise],Marks and speakers
+nar,[no audible response],Marks and speakers
+eoa,[end of audio],Marks and speakers
+sp1,Speaker 1:,Marks and speakers
+sp2,Speaker 2:,Marks and speakers
+sp3,Speaker 3:,Marks and speakers
+itvr,Interviewer:,Marks and speakers
+itve,Interviewee:,Marks and speakers
+mdr,Moderator:,Marks and speakers
+bc,because,Everyday words
+abt,about,Everyday words
+btn,between,Everyday words
+wo,without,Everyday words
+govt,government,Everyday words
+mgmt,management,Everyday words
+devt,development,Everyday words
+esp,especially,Everyday words
+ppl,people,Everyday words
+smth,something,Everyday words
+smn,someone,Everyday words
+evth,everything,Everyday words
+nthg,nothing,Everyday words
+wld,would,Everyday words
+cld,could,Everyday words
+shd,should,Everyday words
+hv,have,Everyday words
+ykn,you know,Everyday words
+imn,I mean,Everyday words
+sof,sort of,Everyday words
+kof,kind of,Everyday words
+alo,a lot of,Everyday words
+itof,in terms of,Everyday words
+wrt,with regard to,Everyday words
+iow,in other words,Everyday words
+otoh,on the other hand,Everyday words
+fe,for example,Everyday words
+eo,each other,Everyday words

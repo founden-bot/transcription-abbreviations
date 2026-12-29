@@ -1,0 +1,36 @@
+name: check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  autohotkey:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: choco install autohotkey -y --no-progress
+      - name: Type a line with the script
+        shell: pwsh
+        run: |
+          @'
+          #Requires AutoHotkey v2.0
+          #Include transcription-abbreviations.ahk
+          box := Gui()
+          field := box.AddEdit("w600")
+          box.Show()
+          WinWaitActive(box)
+          field.Focus()
+          SendLevel 1
+          SetKeyDelay 30, 10
+          SendEvent "Pt has ptosis and a hx of htn, dm2. idr, ina then"
+          Sleep 1500
+          FileAppend field.Value, "typed.txt", "UTF-8"
+          ExitApp
+          '@ | Set-Content typing.ahk
+          $ahk = (Get-ChildItem "$env:ProgramFiles\AutoHotkey" -Recurse -Filter AutoHotkey64.exe | Select-Object -First 1).FullName
+          Start-Process $ahk -ArgumentList '/ErrorStdOut', 'typing.ahk' -NoNewWindow -RedirectStandardError errors.txt -Wait
+          Get-Content errors.txt
+          $typed = Get-Content typed.txt -Raw
+          "Typed: $typed"
+          $want = "Patient has ptosis and a history of hypertension, type 2 diabetes mellitus. I don't recall, [inaudible] then"
+          if ($typed.Trim() -cne $want) { "Wanted: $want"; exit 1 }
